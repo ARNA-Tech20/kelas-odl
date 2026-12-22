@@ -1,5 +1,5 @@
 // Cangkerang app disimpan terus. Video hanya disimpan apabila pengguna memilihnya.
-const V='kelas-ff58587a',VC='kelas-video',S=["./", "manifest.webmanifest", "ikon/192.png", "ikon/512.png", "fon/caveat-latin-700-normal.woff2", "fon/jetbrains-mono-latin-400-normal.woff2", "fon/jetbrains-mono-latin-600-normal.woff2", "fon/lexend-latin-400-normal.woff2", "fon/lexend-latin-500-normal.woff2", "fon/lexend-latin-700-normal.woff2", "fon/patrick-hand-latin-400-normal.woff2"];
+const V='kelas-37236e95',VC='kelas-video',S=["./", "manifest.webmanifest", "ikon/192.png", "ikon/512.png", "fon/caveat-latin-700-normal.woff2", "fon/jetbrains-mono-latin-400-normal.woff2", "fon/jetbrains-mono-latin-600-normal.woff2", "fon/lexend-latin-400-normal.woff2", "fon/lexend-latin-500-normal.woff2", "fon/lexend-latin-700-normal.woff2", "fon/patrick-hand-latin-400-normal.woff2"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(S.map(u=>new Request(u,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('kelas-')&&x!==V&&x!==VC).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 async function video(q){
