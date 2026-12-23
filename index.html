@@ -42,7 +42,7 @@ body:not([data-pg=mula]) header :is(p,#stat,#pen){display:none}body:not([data-pg
 #tabs a{flex:none;color:#fff;text-decoration:none;padding:11px 15px;font:400 21px/1.3 "Patrick Hand",Lexend,sans-serif;border-radius:10px 12px 0 0;margin-top:5px}#tabs a:hover{background:#2b4585}#tabs a[aria-current]{background:var(--bg);color:var(--ink)}
 @media(max-width:640px){#stat{grid-template-columns:minmax(0,1fr);gap:9px;padding-bottom:22px}.bk,.bk:nth-child(n){flex-direction:row;height:auto;padding:11px 12px 11px 26px;transform:none;border-radius:4px 10px 10px 4px;box-shadow:0 5px 0 rgba(0,0,0,.24)}.bk .dd{width:76px;height:76px}#pen{display:none}}
 #pasang{color:#1b2250;background:#ffd83a;border-color:#1b2250;position:absolute;right:max(5vw,16px);bottom:auto;top:12px;z-index:2}#pasang[hidden]{display:none}body[data-pg=mula] #pasang{top:auto;position:static;margin-top:16px}
-header{padding-top:env(safe-area-inset-top)}.ofr{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 0;border-bottom:2px dashed var(--line);max-width:760px}.ofr>span{flex:1 1 220px;font:400 21px/1.3 "Patrick Hand",sans-serif}
+header{padding-top:env(safe-area-inset-top)}#mdl{margin:0 0 34px}#mdl p{margin:0;font-size:15px}#mdl.ada{border:2.5px solid var(--ink);background:var(--sun);border-radius:18px 7px 20px 8px/8px 19px 7px 18px;padding:16px 20px}#mdl ul,.mdk ul{padding-left:20px;margin:8px 0 12px}#mdl li,.mdk li{padding:4px 0;overflow-wrap:anywhere}.mdk{margin-top:36px}.mdk summary{cursor:pointer;padding:10px 0;color:var(--blue);font:400 22px/1.3 "Patrick Hand",sans-serif}.ofr{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 0;border-bottom:2px dashed var(--line);max-width:760px}.ofr>span{flex:1 1 220px;font:400 21px/1.3 "Patrick Hand",sans-serif}
 </style>
 <header><div class="w"><h1>Kelas ODL</h1><p>Tiga buku, satu semester. Tonton, tulis, kemudian uji diri.</p>
 <svg id="pen" viewBox="0 0 270 120" aria-hidden="true"><path d="M8 96C40 70 60 112 92 88S140 70 158 92" fill="none" stroke="#ffd83a" stroke-width="5" stroke-linecap="round"/><g transform="rotate(-24 160 92)"><path d="M160 92l24-11v22z" fill="#f3d3a4"/><path d="M160 92l9-4v8z" fill="#1b2250"/><path d="M184 81h72v22h-72z" fill="#e8453c"/><path d="M184 95h72v8h-72z" fill="#b92c26"/><path d="M256 81h9v22h-9z" fill="#cfd3dd"/></g></svg>
@@ -461,4 +461,11 @@ $('#off').onclick=async e=>{const d=e.target.dataset,k=d.s||d.b||d.h;if(!k)retur
  delete sibuk[k];luar()};
 luar().catch(()=>{});
 vd.addEventListener('error',()=>{if(!navigator.onLine)$('#vt').textContent='Video ini belum disimpan. Sambung internet untuk menontonnya.'});
+
+/* ---------- pautan Moodle: moodle.json dikemas kini oleh tugasan berjadual ---------- */
+const JM={resource:'Fail',url:'Pautan',assign:'Tugasan',quiz:'Kuiz',lesson:'Pelajaran',forum:'Forum',folder:'Folder',page:'Halaman'},pm=x=>`<li><a href="https://odlsystem.utm.my/26271/mod/${encodeURIComponent(x.j)}/view.php?id=${+x.id}" target="_blank" rel="noopener">${esc(x.t)}</a> <small>${JM[x.j]||'Lain-lain'}${x.br?', <b>baharu '+tkh(x.b)+'</b>':''}</small></li>`,tkh=d=>new Date(d+'T00:00').toLocaleDateString('ms-MY',{day:'numeric',month:'short'});
+fetch('moodle.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const kini=Date.now();d.item.forEach(x=>x.br=x.b&&kini-new Date(x.b+'T00:00')<14*864e5);
+ const B=d.item.filter(x=>x.br).sort((a,b)=>b.b.localeCompare(a.b));
+ $('#v-mula').insertAdjacentHTML('afterbegin',`<div id="mdl"${B.length?' class="ada"':''}>${B.length?`<h3>Baharu di Moodle</h3><ul>${B.slice(0,8).map(x=>pm(x).replace('<li>',`<li>${x.k.toUpperCase()}: `)).join('')}</ul>`:''}<p>${B.length?'':'Tiada bahan baharu di Moodle dalam 14 hari lepas. '}Kali terakhir disemak ${tkh(d.disemak)}.</p></div>`);
+ for(const k of Object.keys(C)){const L=d.item.filter(x=>x.k===k).sort((a,b)=>(b.br?1:0)-(a.br?1:0));$('#v-'+k).insertAdjacentHTML('beforeend',`<details class="mdk"><summary>Semua bahan di Moodle (${L.length})</summary><p>Perlu log masuk UTM.</p><ul>${L.map(pm).join('')}</ul></details>`)}}).catch(()=>{});
 }</script></body></html>

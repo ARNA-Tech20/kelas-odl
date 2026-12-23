@@ -1,0 +1,684 @@
+{
+"disemak": "2026-12-22",
+"item": [
+{
+"id": 1394,
+"k": "tcs",
+"j": "forum",
+"t": "Announcements",
+"b": null
+},
+{
+"id": 18426,
+"k": "tcs",
+"j": "resource",
+"t": "2627-1 Course Information",
+"b": null
+},
+{
+"id": 21296,
+"k": "tcs",
+"j": "url",
+"t": "Entry Survey",
+"b": null
+},
+{
+"id": 26838,
+"k": "tcs",
+"j": "forum",
+"t": "Introduce Yourself",
+"b": null
+},
+{
+"id": 28194,
+"k": "tcs",
+"j": "url",
+"t": "WEEK 2 CLASS",
+"b": null
+},
+{
+"id": 29260,
+"k": "tcs",
+"j": "url",
+"t": "WEEK 4 CLASS (3 NOV. 2026)",
+"b": null
+},
+{
+"id": 33646,
+"k": "tcs",
+"j": "url",
+"t": "WEEK 7 (23 NOV 2026)",
+"b": null
+},
+{
+"id": 35392,
+"k": "tcs",
+"j": "url",
+"t": "Tutorial 4 Question 2",
+"b": null
+},
+{
+"id": 21302,
+"k": "tcs",
+"j": "resource",
+"t": "MECS0013 Theory of Sets",
+"b": null
+},
+{
+"id": 21304,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 1 - Theory of Sets",
+"b": null
+},
+{
+"id": 21318,
+"k": "tcs",
+"j": "resource",
+"t": "MECS0013 Languages",
+"b": null
+},
+{
+"id": 21320,
+"k": "tcs",
+"j": "resource",
+"t": "Languages - Summary of Definitions",
+"b": null
+},
+{
+"id": 21322,
+"k": "tcs",
+"j": "url",
+"t": "Explanation on kleene closure and positive closure",
+"b": null
+},
+{
+"id": 21324,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 2 - Languages",
+"b": null
+},
+{
+"id": 21310,
+"k": "tcs",
+"j": "resource",
+"t": "MECS0013 Finite Automata",
+"b": null
+},
+{
+"id": 21312,
+"k": "tcs",
+"j": "url",
+"t": "Example of FA implementation in real life",
+"b": null
+},
+{
+"id": 21314,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 3 - FA",
+"b": null
+},
+{
+"id": 21316,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 4 - FA",
+"b": null
+},
+{
+"id": 29070,
+"k": "tcs",
+"j": "forum",
+"t": "Chapter 3",
+"b": null
+},
+{
+"id": 31726,
+"k": "tcs",
+"j": "resource",
+"t": "RE AND FE: CONVERSION",
+"b": null
+},
+{
+"id": 35394,
+"k": "tcs",
+"j": "resource",
+"t": "T4 Question 2 (step by steps)",
+"b": null
+},
+{
+"id": 21328,
+"k": "tcs",
+"j": "resource",
+"t": "MECS0013 CFG",
+"b": null
+},
+{
+"id": 21330,
+"k": "tcs",
+"j": "url",
+"t": "Designing CFG",
+"b": null
+},
+{
+"id": 21332,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 5 - CFG",
+"b": null
+},
+{
+"id": 21334,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 6 - CFG",
+"b": null
+},
+{
+"id": 35390,
+"k": "tcs",
+"j": "resource",
+"t": "MECS0013 PDA",
+"b": null
+},
+{
+"id": 21338,
+"k": "tcs",
+"j": "url",
+"t": "Push Down Automata",
+"b": null
+},
+{
+"id": 21340,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 7 - PDA",
+"b": null
+},
+{
+"id": 21342,
+"k": "tcs",
+"j": "resource",
+"t": "Turing Machine",
+"b": null
+},
+{
+"id": 21344,
+"k": "tcs",
+"j": "url",
+"t": "Turing machine - overview",
+"b": null
+},
+{
+"id": 21346,
+"k": "tcs",
+"j": "url",
+"t": "TM Tracing",
+"b": null
+},
+{
+"id": 21350,
+"k": "tcs",
+"j": "resource",
+"t": "Tutorial 8 - TM CH",
+"b": null
+},
+{
+"id": 21352,
+"k": "tcs",
+"j": "url",
+"t": "Activity: Languages P1",
+"b": null
+},
+{
+"id": 21354,
+"k": "tcs",
+"j": "wiki",
+"t": "Resources for TCS",
+"b": null
+},
+{
+"id": 21356,
+"k": "tcs",
+"j": "feedback",
+"t": "Give me your feedback",
+"b": null
+},
+{
+"id": 21362,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 1",
+"b": null
+},
+{
+"id": 21364,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 2",
+"b": null
+},
+{
+"id": 21366,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 3",
+"b": null
+},
+{
+"id": 21368,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 4",
+"b": null
+},
+{
+"id": 21370,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 5",
+"b": null
+},
+{
+"id": 21372,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 6",
+"b": null
+},
+{
+"id": 21374,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 7",
+"b": null
+},
+{
+"id": 21376,
+"k": "tcs",
+"j": "assign",
+"t": "Submission Tutorial 8",
+"b": null
+},
+{
+"id": 1396,
+"k": "dsa",
+"j": "forum",
+"t": "Announcements",
+"b": null
+},
+{
+"id": 18692,
+"k": "dsa",
+"j": "url",
+"t": "Online Meeting Link (19 Oct, 4 & 10 Nov, 22 Dec, 5 & 19 Jan)",
+"b": null
+},
+{
+"id": 25804,
+"k": "dsa",
+"j": "resource",
+"t": "Self Instructional Manual",
+"b": null
+},
+{
+"id": 25864,
+"k": "dsa",
+"j": "quiz",
+"t": "Mid-Term Part 1",
+"b": null
+},
+{
+"id": 25866,
+"k": "dsa",
+"j": "quiz",
+"t": "Mid-Term Part 2",
+"b": null
+},
+{
+"id": 31590,
+"k": "dsa",
+"j": "assign",
+"t": "Submission Mid-Term Part 2",
+"b": null
+},
+{
+"id": 25868,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 1 Introduction",
+"b": null
+},
+{
+"id": 25870,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 2 ADT",
+"b": null
+},
+{
+"id": 25872,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 3 Recursive",
+"b": null
+},
+{
+"id": 25874,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 4 Algorithm Efficiency",
+"b": null
+},
+{
+"id": 25876,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 5 Sorting",
+"b": null
+},
+{
+"id": 25878,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 6 Searching",
+"b": null
+},
+{
+"id": 25880,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 7 Linked List",
+"b": null
+},
+{
+"id": 25882,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 8 Stack",
+"b": null
+},
+{
+"id": 25884,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 9 Queue",
+"b": null
+},
+{
+"id": 25886,
+"k": "dsa",
+"j": "lesson",
+"t": "Chapter 10 Tree",
+"b": null
+},
+{
+"id": 27322,
+"k": "dsa",
+"j": "assign",
+"t": "Lab 1",
+"b": null
+},
+{
+"id": 25888,
+"k": "dsa",
+"j": "assign",
+"t": "Lab 2",
+"b": null
+},
+{
+"id": 25890,
+"k": "dsa",
+"j": "assign",
+"t": "Lab 3",
+"b": null
+},
+{
+"id": 25892,
+"k": "dsa",
+"j": "assign",
+"t": "Assignment 1",
+"b": null
+},
+{
+"id": 25896,
+"k": "dsa",
+"j": "glossary",
+"t": "Online Class Recording",
+"b": null
+},
+{
+"id": 25818,
+"k": "dsa",
+"j": "folder",
+"t": "Lecture Notes",
+"b": null
+},
+{
+"id": 25898,
+"k": "dsa",
+"j": "page",
+"t": "Exercise on recursive",
+"b": null
+},
+{
+"id": 25900,
+"k": "dsa",
+"j": "folder",
+"t": "Pass Year Paper (Test 1, Topic 1 - 5)",
+"b": null
+},
+{
+"id": 25904,
+"k": "dsa",
+"j": "url",
+"t": "Install VSCode for C++ Programming",
+"b": null
+},
+{
+"id": 25906,
+"k": "dsa",
+"j": "page",
+"t": "Useful Link to Learn C++",
+"b": null
+},
+{
+"id": 25910,
+"k": "dsa",
+"j": "folder",
+"t": "Pass Year Example (Test 2, Topic 6 & 7)",
+"b": null
+},
+{
+"id": 1400,
+"k": "ai",
+"j": "forum",
+"t": "Announcements",
+"b": null
+},
+{
+"id": 27764,
+"k": "ai",
+"j": "resource",
+"t": "SIM_CI",
+"b": null
+},
+{
+"id": 27766,
+"k": "ai",
+"j": "resource",
+"t": "Course Information",
+"b": null
+},
+{
+"id": 27768,
+"k": "ai",
+"j": "resource",
+"t": "Project Description",
+"b": null
+},
+{
+"id": 27770,
+"k": "ai",
+"j": "resource",
+"t": "Sample Proposal Format",
+"b": null
+},
+{
+"id": 27772,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Note_Intro to AI",
+"b": null
+},
+{
+"id": 27774,
+"k": "ai",
+"j": "forum",
+"t": "Introduction to AI",
+"b": null
+},
+{
+"id": 27780,
+"k": "ai",
+"j": "forum",
+"t": "Introduction to Knowledge Representation",
+"b": null
+},
+{
+"id": 27778,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Note_Intro to KR",
+"b": null
+},
+{
+"id": 27788,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Note_KR_part2",
+"b": null
+},
+{
+"id": 27790,
+"k": "ai",
+"j": "assign",
+"t": "Class Activity 1_Submission",
+"b": null
+},
+{
+"id": 27792,
+"k": "ai",
+"j": "assign",
+"t": "Class Activity 2_Submission",
+"b": null
+},
+{
+"id": 27800,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Note_Problem Solving",
+"b": null
+},
+{
+"id": 27798,
+"k": "ai",
+"j": "forum",
+"t": "Search Algorithm_intro",
+"b": null
+},
+{
+"id": 27802,
+"k": "ai",
+"j": "resource",
+"t": "Video & lecture notes_Search Algorithm_Blind",
+"b": null
+},
+{
+"id": 27804,
+"k": "ai",
+"j": "assign",
+"t": "Class Activity 3",
+"b": null
+},
+{
+"id": 27822,
+"k": "ai",
+"j": "assign",
+"t": "Class Activity Instruction",
+"b": null
+},
+{
+"id": 27808,
+"k": "ai",
+"j": "assign",
+"t": "Proposal & Assignment 1_Submission",
+"b": null
+},
+{
+"id": 27810,
+"k": "ai",
+"j": "assign",
+"t": "Assignment 2",
+"b": null
+},
+{
+"id": 27812,
+"k": "ai",
+"j": "assign",
+"t": "Assignment 3",
+"b": null
+},
+{
+"id": 27818,
+"k": "ai",
+"j": "resource",
+"t": "lecture note",
+"b": null
+},
+{
+"id": 27820,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Notes_heuristic evaluation",
+"b": null
+},
+{
+"id": 27824,
+"k": "ai",
+"j": "assign",
+"t": "Class Activity 4 (heuristic)",
+"b": null
+},
+{
+"id": 27826,
+"k": "ai",
+"j": "assign",
+"t": "Class Activity 4a(heuristic evaluation)",
+"b": null
+},
+{
+"id": 27828,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Note_heuristic in games",
+"b": null
+},
+{
+"id": 27830,
+"k": "ai",
+"j": "assign",
+"t": "Class activity 4b(heuristic in games)",
+"b": null
+},
+{
+"id": 27838,
+"k": "ai",
+"j": "resource",
+"t": "Lecture Note",
+"b": null
+}
+]
+}
