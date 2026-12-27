@@ -1,5 +1,5 @@
 // Cangkerang app disimpan terus. Video hanya disimpan apabila pengguna memilihnya.
-const V='kelas-577fe0ea',VC='kelas-video',S=["./", "moodle.json", "manifest.webmanifest", "ikon/192.png", "ikon/512.png", "fon/caveat-latin-700-normal.woff2", "fon/jetbrains-mono-latin-400-normal.woff2", "fon/jetbrains-mono-latin-600-normal.woff2", "fon/lexend-latin-400-normal.woff2", "fon/lexend-latin-500-normal.woff2", "fon/lexend-latin-700-normal.woff2", "fon/patrick-hand-latin-400-normal.woff2"];
+const V='kelas-92df35ad',VC='kelas-video',S=["./", "moodle.json", "manifest.webmanifest", "buku/", "buku/b1.json", "buku/b2.json", "buku/b3.json", "buku/b4.json", "buku/b5.json", "ikon/192.png", "ikon/512.png", "fon/caveat-latin-700-normal.woff2", "fon/jetbrains-mono-latin-400-normal.woff2", "fon/jetbrains-mono-latin-600-normal.woff2", "fon/lexend-latin-400-normal.woff2", "fon/lexend-latin-500-normal.woff2", "fon/lexend-latin-700-normal.woff2", "fon/patrick-hand-latin-400-normal.woff2"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(S.map(u=>new Request(u,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('kelas-')&&x!==V&&x!==VC).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 async function video(q){
@@ -12,6 +12,6 @@ async function video(q){
 addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);
   if(q.method!=='GET'||u.origin!==location.origin)return;
   if(u.pathname.endsWith('.mp4')){if(q.headers.has('range')||q.destination==='video')e.respondWith(video(q));return}
-  if(q.mode==='navigate'){e.respondWith(fetch(q).then(async r=>{if(r.ok)(await caches.open(V)).put('./',r.clone());return r}).catch(()=>caches.match('./')));return}
+  if(q.mode==='navigate'){const k=u.pathname.includes('/buku/')?'buku/':'./';e.respondWith(fetch(q).then(async r=>{if(r.ok)(await caches.open(V)).put(k,r.clone());return r}).catch(()=>caches.match(k)));return}
   if(u.pathname.endsWith('/moodle.json')){e.respondWith(fetch(q,{cache:'no-cache'}).then(async r=>{if(r.ok)(await caches.open(V)).put('moodle.json',r.clone());return r}).catch(()=>caches.match('moodle.json')));return}
   e.respondWith(caches.match(q).then(r=>r||fetch(q)))});
